@@ -1,6 +1,6 @@
 #include "func1.h"
 
-int foo(void)
+void foo(void)
 {
     printf("This if foo\n");
 }
